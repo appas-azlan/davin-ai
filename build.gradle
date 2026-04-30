@@ -1,0 +1,29 @@
+plugins {
+    id 'groovy'
+}
+
+repositories {
+    mavenCentral()
+}
+
+sourceCompatibility = '1.8'
+targetCompatibility = '1.8'
+
+sourceSets {
+    main {
+        groovy {
+            srcDirs = ['Include/scripts/groovy', 'Keywords']
+        }
+    }
+}
+
+// Note: Katalon Studio manages its own dependencies.
+// This build.gradle is for IDE support and CI/CD integration only.
+// Dependencies below are for reference - actual resolution happens within Katalon Studio.
+dependencies {
+    // Katalon dependencies are managed by Katalon Studio runtime
+    // Uncomment below for IDE support if needed:
+    // implementation 'com.kms:katalon-studio-engine:8.0.0'
+    // implementation 'org.seleniumhq.selenium:selenium-java:4.8.0'
+    // implementation 'org.codehaus.groovy:groovy-all:2.5.14'
+}
