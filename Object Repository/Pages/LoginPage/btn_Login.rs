@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Login/Sign In button on the Login page</description>
+   <description>Log in button on the Login modal (demoblaze.com) - calls logIn() onclick</description>
    <name>btn_Login</name>
    <tag></tag>
    <elementGuidId>login-submit-button</elementGuidId>
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//button[@id='login' or @type='submit' or contains(text(),'Login') or contains(text(),'Sign In')]</value>
+         <value>//div[@id='logInModal']//button[contains(@onclick,'logIn()')]</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>button#login, button[type='submit']</value>
+         <value>#logInModal .btn-primary</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -22,5 +22,12 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>logIn()</value>
    </webElementProperties>
 </WebElementEntity>

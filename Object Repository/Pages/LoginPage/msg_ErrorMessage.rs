@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Error message displayed on login failure</description>
+   <description>Error message displayed on login failure (demoblaze uses browser alert dialogs)</description>
    <name>msg_ErrorMessage</name>
    <tag></tag>
    <elementGuidId>login-error-message</elementGuidId>

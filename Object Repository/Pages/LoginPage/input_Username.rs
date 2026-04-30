@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <WebElementEntity>
-   <description>Username input field on the Login page</description>
+   <description>Username input field on the Login modal (demoblaze.com)</description>
    <name>input_Username</name>
    <tag></tag>
    <elementGuidId>login-username-input</elementGuidId>
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//input[@id='username' or @name='username' or @placeholder='Username']</value>
+         <value>//input[@id='loginusername']</value>
       </entry>
       <entry>
          <key>CSS</key>
-         <value>input#username, input[name='username']</value>
+         <value>input#loginusername</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -26,8 +26,8 @@
    <webElementProperties>
       <isSelected>true</isSelected>
       <matchCondition>equals</matchCondition>
-      <name>type</name>
+      <name>id</name>
       <type>Main</type>
-      <value>text</value>
+      <value>loginusername</value>
    </webElementProperties>
 </WebElementEntity>
