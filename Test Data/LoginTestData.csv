@@ -1,0 +1,8 @@
+username,password,expected_result
+valid_user,valid_password,success
+invalid_user,invalid_password,failure
+valid_user,wrong_password,failure
+,valid_password,failure
+valid_user,,failure
+special@user.com,P@ssw0rd!,success
+admin,admin123,success

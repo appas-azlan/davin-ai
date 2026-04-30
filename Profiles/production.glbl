@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description>Production environment execution profile (read-only tests)</description>
+   <name>production</name>
+   <tag></tag>
+   <defaultProfile>false</defaultProfile>
+   <GlobalVariableEntity>
+      <defaultValue>'https://www.your-application-url.com'</defaultValue>
+      <description>Base URL of the production environment</description>
+      <initValue>'https://www.your-application-url.com'</initValue>
+      <name>url</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>'production'</defaultValue>
+      <description>Environment name</description>
+      <initValue>'production'</initValue>
+      <name>environment</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>45</defaultValue>
+      <description>Default timeout in seconds (higher for production)</description>
+      <initValue>45</initValue>
+      <name>timeout</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>'chrome'</defaultValue>
+      <description>Browser to use for testing</description>
+      <initValue>'chrome'</initValue>
+      <name>browser</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <defaultValue>true</defaultValue>
+      <description>Run browser in headless mode (production default)</description>
+      <initValue>true</initValue>
+      <name>headless</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>

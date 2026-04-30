@@ -1,0 +1,45 @@
+# Katalon Studio generated files
+bin/
+build/
+.gradle/
+.classpath
+.project
+.settings/
+*.class
+
+# Reports (generated during execution - keep structure but not content)
+Reports/*
+!Reports/.gitkeep
+
+# Logs (generated during execution)
+Logs/*
+!Logs/.gitkeep
+
+# Driver binaries (managed by Katalon)
+Drivers/*
+!Drivers/.gitkeep
+
+# IDE specific
+.idea/
+*.iml
+.vscode/
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Katalon temp files
+.cache/
+Temp/
+
+# Backup files
+*.bak
+*.tmp
+
+# External libraries
+Libs/
+
+# Checkpoint
+Checkpoints/
